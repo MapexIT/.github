@@ -14,7 +14,7 @@ You can use our work in two ways. **PageHarbor** and **Kernova** are online serv
 
 ## Our products
 
-<picture><source media="(max-width: 600px)" srcset="./assets/pageharbor-mobile.svg"><img src="./assets/pageharbor.svg" alt="PageHarbor, SaaS, in development. Your website, managed by asking." width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/pageharbor-mobile.svg"><img src="./assets/pageharbor.svg" alt="PageHarbor, SaaS. Your website, managed by asking." width="100%"></picture>
 
 ### A website that keeps up with your business
 
@@ -26,8 +26,6 @@ Updating a website shouldn't mean waiting for a developer or wrestling with an e
 <tr><td width="30%"><b>Change your mind</b></td><td>Earlier versions are kept, and you can roll back if something doesn't feel right.</td></tr>
 <tr><td width="30%"><b>Take it with you</b></td><td>Let us host the site on your own domain, or export the source and keep it.</td></tr>
 </table>
-
-> **Still in development.** PageHarbor isn't open to customers yet. We will open it once we are happy with it.
 
 <picture><source media="(max-width: 600px)" srcset="./assets/kernova-mobile.svg"><img src="./assets/kernova.svg" alt="Kernova, SaaS, in development. IT courses that end with proof you can share." width="100%"></picture>
 
@@ -41,7 +39,7 @@ Plenty of courses show you what to type. Kernova is written to explain *why* it 
 <tr><td width="30%"><b>Proof that counts</b></td><td>Pass the final test and receive a digitally signed certificate that an employer can verify online.</td></tr>
 </table>
 
-> **Still in development.** Kernova isn't open to learners yet, and we will say so here when it is.
+> **Still in development.** Kernova isn't open to learners yet. We will open it once we are happy with it.
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ade-mobile.svg"><img src="./assets/ade.svg" alt="ADE, open source. Run coding agents side by side. Stay in charge." width="100%"></picture>
 
