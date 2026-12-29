@@ -17,12 +17,12 @@ pnpm dev
 
 **ClipForge Studio** is a local workspace to plan, script, generate, review and schedule posts for YouTube, Facebook, Instagram and TikTok. MIT licence. The repository is not public yet.
 
-<picture><source media="(max-width: 600px)" srcset="./assets/kernova-mobile.svg"><img src="./assets/kernova.svg" alt="Kernova, SaaS. IT courses that end with proof you can share." width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/kernova-mobile.svg"><img src="./assets/kernova.svg" alt="Kernova, SaaS, in development. IT courses that end with proof you can share." width="100%"></picture>
 
-**Kernova** teaches IT at your own pace. Work through the lessons, pass the final test and earn a digitally signed certificate that anyone can verify.
+**Kernova** teaches IT at your own pace. Work through the lessons, pass the final test and earn a digitally signed certificate that anyone can verify. In development.
 
-<picture><source media="(max-width: 600px)" srcset="./assets/pageharbor-mobile.svg"><img src="./assets/pageharbor.svg" alt="PageHarbor, SaaS, in development. Your website, managed by asking." width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/pageharbor-mobile.svg"><img src="./assets/pageharbor.svg" alt="PageHarbor, SaaS. Your website, managed by asking." width="100%"></picture>
 
-**PageHarbor** lets you describe a change to your website, check it in a private preview and publish when you are happy with it. In development.
+**PageHarbor** lets you describe a change to your website, check it in a private preview and publish when you are happy with it.
 
 Found a bug in ADE or have an idea for it? [Open an issue](https://github.com/MapexIT/ADE/issues) or send a pull request.
